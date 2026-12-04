@@ -11,11 +11,11 @@
 - [ ] Reseñar la figura del consejo como está en el PDF del DNP que está, a su vez, ya reseñada en papel (**urgente**)
 
 ## lecturas 
-- [ ] Desarrollar el mapa conceptual del libro *introducción a la teoría de la sociedad de Niklas Luhmann*
-- [ ] Leer artículo 'Inclusión y exclusión en el sistema de arte de Luhmann'
-- [ ] Releer y comparar Sociología Política de Luhmann con mis notas sobre ese libro  (escuchar el video en YouTube asociado)
+- [x] Desarrollar el mapa conceptual del libro *introducción a la teoría de la sociedad de Niklas Luhmann*
+- [x] Leer artículo 'Inclusión y exclusión en el sistema de arte de Luhmann'
+- [x] Releer y comparar Sociología Política de Luhmann con mis notas sobre ese libro  (escuchar el video en YouTube asociado)
 ## Semillero
-- [ ] Nuevo proyecto del semillero 2025: Convocatoria de nuevos integrantes y nuevo proyecto asociado de prueba: construir borrador
+- [x] Nuevo proyecto del semillero 2025: Convocatoria de nuevos integrantes y nuevo proyecto asociado de prueba: construir borrador
 ## Trabajo de grado
 - [x] Diseñar para el martes 8 de octubre una metodología definitiva de captura de información 
 - [x] Avanzar en la construcción de base de datos reticular
